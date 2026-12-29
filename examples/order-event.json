@@ -1,0 +1,13 @@
+{
+  "order_id": "DEMO-001",
+  "status": "processing",
+  "currency": "USD",
+  "total": 120.00,
+  "items": [
+    {
+      "description": "Sample product",
+      "quantity": 1
+    }
+  ],
+  "payment_method": "card"
+}
